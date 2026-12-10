@@ -2,6 +2,8 @@
 
 **Working content set · Preliminary draft for review · 9 December 2026**
 
+Looking for the learner pages? Visit: **https://rob-foulkrod.github.io/clientPortal/**
+
 Built from the *Advanced Skilling Use Case: From Business Request to Product Delivery and Readiness* (the client reporting example) and the session outline shared with WTW on 7 December 2026.
 
 ---
