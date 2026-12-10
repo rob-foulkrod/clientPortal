@@ -106,15 +106,7 @@ CHECK   Then list the five questions I should ask the requester to complete the 
 [paste the request]
 ```
 
-### 6. Triage new requests automatically (optional)
-*Copilot Cowork, event-driven task*
 
-```text
-When an email arrives with "New request" in the subject, read it and its attachments and use my
-intake-triage skill to map it to our intake fields. Check my email and Teams for earlier
-discussion of the same topic. Save the intake summary to [SharePoint folder] and draft (don't
-send) a reply to the sender with the open questions. Ask me before sending anything.
-```
 
 ## Skills and agents to build
 
@@ -175,12 +167,7 @@ https://github.github.com/spec-kit/reference/agentic-assessment.html
 
 https://github.com/microsoft/azure-devops-skills
 
-## Running example: client reporting
 
-- **The ask as received:** clients navigate the application, pick a report and a period, then wait several minutes; they're limited to about five standard reports; anything else is fulfilled manually by internal teams.
-- **Show:** steps S1 to S5 of Skilling-Plan-Epic-5622.md. The idea comes from the evidence pack (sample-content/pre-5622-evidence). The board check finds that Epic 5622 was already logged, the 2025 pilot stopped by D-002 and the related client requests. The Microsoft 365 check finds a promise to Woodgrove Bank that conflicts with D-002. The intake for 5622 comes last.
-- **Deliberately brief variant:** "We need a new module because of the legislative change." Prompt 5 returns mostly "Not stated", which is the point: the gaps become the conversation with the requester.
-- **Other teams' version of the ask:** an intake form, a meeting note, an email thread or a regulatory bulletin. The same moves apply: pull the idea together, build the search brief, check the board and Microsoft 365, map to fields, list the questions.
 
 ## Human checkpoint
 
@@ -189,18 +176,7 @@ https://github.com/microsoft/azure-devops-skills
 - Open any item Copilot labels "rejected" and confirm it; a Closed state isn't always a rejection.
 - Nothing is created in the backlog in this phase.
 
-## Following along without the tools
 
-- Run prompt 5 in Copilot Chat on the brief request.
-- Paste a sample backlog export into Copilot Chat and apply prompt 3's output rules to it.
-
-## To build
-
-- [x] ClientPortal backlog in Azure DevOps, with Epic 5622
-- [x] Evidence pack for the client reporting idea: sample-content/pre-5622-evidence
-- [ ] The brief legislative request
-- [ ] Test backlog-scout against the remote Azure DevOps MCP Server in read-only mode
-- [ ] Confirm WTW's intake field names so prompt 5 matches their template
 
 ## Sources
 
